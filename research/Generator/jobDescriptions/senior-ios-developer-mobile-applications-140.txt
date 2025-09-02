@@ -1,0 +1,29 @@
+Senior iOS Developer - Mobile Applications
+Remote, Global · 4 days ago
+
+About the job
+**Senior iOS Developer - **Mobile Applications **Location: **Remote, Global Permanent Remote **Contract length** - 6 - 12 Months **Opportunit**y- Full Time, 8 hours, Overlap Required: 3 hours **GMT Total Years Of exp**: 5+ years experience **Mandatory Skills**: Swift - 4 yrs, iOS SDK - 4 yrs, UIKit/SwiftUI - 3 yrs, Xcode - 4 yrs **About The Role **We are looking for a Senior iOS Developer to join our mobile development team. You will be responsible for designing and building advanced applications for the iOS platform, collaborating with cross-functional teams, and mentoring junior developers. The ideal candidate has a passion for mobile technologies and delivering exceptional user experiences. **Responsibilities**
+* Design and build applications for the iOS platform using Swift and Apple's latest frameworks.
+* Collaborate with cross-functional teams to define, design, and ship new features.
+* Ensure the performance, quality, and responsiveness of applications.
+* Identify and correct bottlenecks and fix bugs.
+* Help maintain code quality, organization, and automatization.
+* Implement automated testing and continuous integration practices.
+* Stay up-to-date with the latest iOS frameworks, practices, and patterns.
+* Mentor junior iOS developers and contribute to technical decisions.
+**Requirements**
+* Strong proficiency in Swift and the iOS SDK.
+* Experience with UIKit, SwiftUI, and other Apple frameworks.
+* Knowledge of iOS design principles, patterns, and best practices.
+* Understanding of Apple's design guidelines and App Store submission process.
+* Experience with RESTful APIs and JSON parsing.
+* Familiarity with Git and GitHub workflow.
+* Experience with Core Data, SQLite, or other local storage solutions.
+* Strong problem-solving skills and attention to detail.
+We are looking for a Senior iOS Developer to join our mobile development team. If you're passionate about mobile applications and eager to push the boundaries of mobile applications-driven software development, we'd love to hear from you! **Nice To Have**
+* Experience with reactive programming (RxSwift, Combine).
+* Knowledge of architectural patterns (MVVM, Clean Architecture).
+* Experience with CI/CD for mobile applications (Fastlane, GitHub Actions).
+* Understanding of accessibility and internationalization best practices.
+* Experience with SwiftUI and Combine frameworks.
+Skills: swift,ios sdk,uikit,swiftui,xcode,cocoa touch,core data,sqlite,rest apis,json,git,github,mobile development,app architecture,mvvm,clean architecture,ui/ux,app performance,memory management,autolayout,storyboards,dependency injection,unit testing,xctest,ui testing,swift package manager,cocoapods,debugging,code review,fastlane,ci/cd,apple human interface guidelines,app store connect,push notifications,authentication,rxswift,combine,concurrency,grand central dispatch,core animation,arkit,mapkit,healthkit,coreml,vision,simd,metal

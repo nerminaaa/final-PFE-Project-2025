@@ -1,0 +1,30 @@
+Full Stack Developer - Web Development
+Remote, Europe · 2 weeks ago
+
+**About the job**
+**Full Stack Developer - Web Development**
+**Location:** Remote, Europe (Remote)
+**Contract Length:** 12 - 24 Months
+**Work Type:** Full Time, 8 hours/day
+**Overlap Required:** 4 hours
+**Timezone:** CET
+**Experience:** 4+ years
+**Mandatory Skills:** React - 3 yrs, Node.js - 3 yrs, TypeScript - 2 yrs, GraphQL - 1 yr
+
+**Role Description**
+Develop and maintain modern web applications using React and Node.js.
+
+**Responsibilities**
+* Build and optimize frontend and backend components.
+* Implement GraphQL and RESTful APIs.
+* Optimize for performance and scalability.
+
+**Requirements**
+* Strong proficiency in React, Node.js, and TypeScript.
+* Experience with modern frontend tools and workflows.
+* Familiarity with database technologies.
+
+**Nice To Have**
+* Experience with Next.js and AWS.
+
+**Skills**: React, Node.js, GraphQL, PostgreSQL

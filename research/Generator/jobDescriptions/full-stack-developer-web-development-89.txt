@@ -1,0 +1,29 @@
+Full Stack Developer - Web Development
+Remote, Europe · 2 weeks ago
+
+About the job
+**Full Stack Developer - **Web Development **Location: **Remote, Europe Permanent Remote **Contract length** - 12 - 24 Months **Opportunit**y- Full Time, 8 hours, Overlap Required: 4 hours **CET Total Years Of exp**: 4+ years experience **Mandatory Skills**: React - 3 yrs, Node.js - 3 yrs, TypeScript - 2 yrs, GraphQL - 1 yr **About The Role **We are seeking a skilled Full Stack Developer to join our agile team building modern web applications. You will be responsible for developing both frontend and backend components, implementing responsive designs, and ensuring application performance and scalability across our product suite. **Responsibilities**
+* Design and develop feature-rich frontend components using React, Redux, and TypeScript.
+* Build RESTful APIs and GraphQL endpoints using Node.js and Express.
+* Work with database technologies including MongoDB, PostgreSQL, and Redis.
+* Implement responsive web designs and ensure cross-browser compatibility.
+* Write clean, maintainable, and well-documented code.
+* Participate in code reviews and contribute to architectural decisions.
+* Optimize applications for maximum speed and scalability.
+* Collaborate with product managers, designers, and other stakeholders.
+**Requirements**
+* Strong proficiency in React, Node.js, and TypeScript.
+* Experience with modern frontend tools and workflows (Webpack, ESLint, Jest).
+* Knowledge of GraphQL and RESTful API design principles.
+* Solid understanding of database design and optimization.
+* Experience with version control systems, particularly Git.
+* Familiarity with CI/CD pipelines and deployment strategies.
+* Good understanding of web security principles and best practices.
+* Bachelor's degree in Computer Science or equivalent practical experience.
+We are seeking a skilled Full Stack Developer to join our agile team building modern web applications. If you're passionate about web development and eager to push the boundaries of web development-driven software development, we'd love to hear from you! **Nice To Have**
+* Experience with Next.js or other React frameworks.
+* Knowledge of containerization using Docker and Kubernetes.
+* Experience with AWS or other cloud service providers.
+* Contributions to open-source projects.
+* Understanding of microservice architecture principles.
+Skills: react,node.js,typescript,javascript,graphql,restful apis,mongodb,postgresql,redis,webpack,eslint,jest,git,ci/cd,redux,express.js,responsive design,cross-browser compatibility,database design,web security,html5,css3,sass,less,material-ui,tailwind css,ui/ux,agile methodologies,scrum,api development,oauth,jwt,websockets,next.js,docker,aws,cloud services,microservices

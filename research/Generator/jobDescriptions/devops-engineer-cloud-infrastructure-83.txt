@@ -1,0 +1,29 @@
+DevOps Engineer - Cloud Infrastructure
+Remote, US · 5 days ago
+
+About the job
+**DevOps Engineer - **Cloud Infrastructure **Location: **Remote, US Permanent Remote **Contract length** - Permanent **Opportunit**y- Full Time, 8 hours, Overlap Required: 5 hours **PST/EST Total Years Of exp**: 5+ years experience **Mandatory Skills**: AWS - 3 yrs, Kubernetes - 3 yrs, Terraform - 2 yrs, CI/CD pipelines - 3 yrs **About The Role **We are seeking an experienced DevOps Engineer to help build and maintain our cloud infrastructure and deployment processes. You will be responsible for designing, implementing, and managing our AWS-based infrastructure using Infrastructure as Code principles, containerization, and automated CI/CD pipelines. **Responsibilities**
+* Design, implement, and manage AWS cloud infrastructure using Terraform.
+* Build and maintain Kubernetes clusters for application deployment.
+* Develop and optimize CI/CD pipelines using GitHub Actions, Jenkins, or CircleCI.
+* Implement monitoring, alerting, and logging solutions using Prometheus, Grafana, and ELK stack.
+* Automate infrastructure deployment, scaling, and disaster recovery processes.
+* Collaborate with development teams to improve deployment workflows and application performance.
+* Ensure system security, reliability, and compliance.
+* Provide on-call support and troubleshoot production issues.
+**Requirements**
+* Strong experience with AWS services (EC2, S3, RDS, EKS, Lambda, etc.).
+* Proficiency with Infrastructure as Code tools, particularly Terraform.
+* Experience with containerization using Docker and orchestration with Kubernetes.
+* Solid understanding of CI/CD principles and experience with CI/CD tools.
+* Knowledge of monitoring, logging, and observability best practices.
+* Experience with Linux system administration.
+* Strong scripting skills (Bash, Python).
+* Understanding of network security concepts and best practices.
+We are seeking an experienced DevOps Engineer to help build and maintain our cloud infrastructure and deployment processes. If you're passionate about cloud infrastructure and eager to push the boundaries of cloud infrastructure-driven software development, we'd love to hear from you! **Nice To Have**
+* Experience with multiple cloud providers (AWS, GCP, Azure).
+* Knowledge of security automation and compliance as code.
+* Experience with service mesh technologies like Istio.
+* Familiarity with GitOps workflows.
+* Experience with database administration and optimization.
+Skills: aws,kubernetes,terraform,ci/cd pipelines,docker,infrastructure as code,linux,bash,python,github actions,jenkins,circleci,prometheus,grafana,elk stack,monitoring,logging,observability,cloud architecture,microservices,disaster recovery,high availability,security,networking,load balancing,auto-scaling,serverless,lambda,ec2,s3,rds,eks,cloudformation,ansible,configuration management,git,devops,sre,istio,service mesh,gitops,argocd,helm,cloud security,compliance

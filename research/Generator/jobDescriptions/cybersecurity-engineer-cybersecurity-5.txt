@@ -1,0 +1,19 @@
+Cybersecurity Engineer - Cybersecurity
+Remote, Global · 3 days ago
+
+About the job
+**Cybersecurity Engineer - **Cybersecurity **Location: **Remote, Global Permanent Remote **Contract length** - Permanent **Opportunit**y- Full Time, 8 hours, Overlap Required: 3 hours **UTC Total Years Of exp**: 4+ years experience **Mandatory Skills**: Network Security - 3 yrs, Penetration Testing - 2 yrs, Incident Response - 2 yrs **About The Role **We are looking for a Cybersecurity Engineer to protect digital assets and secure systems. You will monitor networks, detect vulnerabilities, and mitigate threats. **Responsibilities**
+* Monitor network traffic for suspicious activity
+* Perform vulnerability assessments and penetration tests
+* Develop and update incident response plans
+* Collaborate with IT to implement security measures
+**Requirements**
+* Experience with cybersecurity tools and techniques
+* Knowledge of network protocols and security standards
+* Ability to respond to security incidents promptly
+* Analytical skills with attention to detail
+* Certifications like CISSP or CEH are a plus
+We are looking for a Cybersecurity Engineer to protect digital assets and secure systems. If you're passionate about cybersecurity and eager to push the boundaries of cybersecurity-driven software development, we'd love to hear from you! **Nice To Have**
+* Experience with cloud security
+* Familiarity with regulatory compliance standards
+Skills: cybersecurity,penetration testing,network security,incident response,vulnerability assessment,SIEM,CISSP,CEH,firewall configuration

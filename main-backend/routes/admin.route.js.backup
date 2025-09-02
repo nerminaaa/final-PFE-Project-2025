@@ -1,0 +1,343 @@
+const express = require("express");
+const router = express.Router();
+const prisma = require("../prisma");
+const { authenticate } = require("../middleware/auth.middleware");
+const { requireAdmin } = r; // Ensure we have data to process
+if (!response.data || response.data.length === 0) {
+  console.log("No data returned from FastAPI service");
+  return res.status(200).json({
+    success: true,
+    message: "No candidate matches found for this job",
+    recommendations: [],
+  });
+}
+
+console.log(
+  "Processing response data:",
+  JSON.stringify(response.data[0]).substring(0, 200) + "..."
+);
+
+// Map the rankings to include user information
+const recommendations = response.data.map((result) => {
+  // Find the CV by filename
+  const cv = cvs.find((c) => c.fileName === result.cv_filename);
+
+  if (!cv) {
+    console.log(`CV not found for filename: ${result.cv_filename}`);
+    // Instead of returning null, create a recommendation without CV info
+    return {
+      ...result,
+      user: {
+        id: null,
+        name: result.cv_data?.full_name || "Unknown",
+        email: result.email || "unknown@example.com",
+      },
+      cv: {
+        id: null,
+        fileName: result.cv_filename,
+        skills: result.skills || result.cv_data?.skills || [],
+        experiences: result.experiences || result.cv_data?.experiences || [],
+        education: result.education || result.cv_data?.education || [],
+      },
+    };
+  }
+});
+const multer = require("multer");
+const path = require("path");
+const fs = require("fs");
+const FormData = require("form-data");
+const axios = require("axios");
+
+// Configure multer for file upload
+const storage = multer.diskStorage({
+  destination: function (req, file, cb) {
+    const uploadDir = path.join(__dirname, "../uploads");
+    // Create directory if it doesn't exist
+    if (!fs.existsSync(uploadDir)) {
+      fs.mkdirSync(uploadDir, { recursive: true });
+    }
+    cb(null, uploadDir);
+  },
+  filename: function (req, file, cb) {
+    // Create unique filename with original extension
+    const uniqueSuffix = Date.now() + "-" + Math.round(Math.random() * 1e9);
+    cb(null, uniqueSuffix + path.extname(file.originalname));
+  },
+});
+
+// File filter function (only accept PDF files)
+const fileFilter = (req, file, cb) => {
+  if (file.mimetype === "application/pdf") {
+    cb(null, true);
+  } else {
+    cb(new Error("Only PDF files are allowed"), false);
+  }
+};
+
+const upload = multer({
+  storage: storage,
+  limits: {
+    fileSize: 10 * 1024 * 1024, // 10MB max size
+  },
+  fileFilter: fileFilter,
+});
+
+// Get job recommendations based on CV
+router.post(
+  "/employee-recommendations",
+  authenticate,
+  requireAdmin,
+  async (req, res) => {
+    try {
+      const { jobId } = req.body;
+
+      if (!jobId) {
+        return res.status(400).json({
+          error: "Job ID is required",
+        });
+      }
+
+      // Get the job description
+      const job = await prisma.job.findUnique({
+        where: {
+          id: jobId,
+        },
+      });
+
+      if (!job) {
+        return res.status(404).json({
+          error: "Job not found",
+        });
+      }
+
+      // Get all CVs from the database
+      const cvs = await prisma.cV.findMany({
+        select: {
+          id: true,
+          fileName: true,
+          filePath: true,
+          skills: true,
+          experiences: true,
+          education: true,
+          userId: true,
+          user: {
+            select: {
+              id: true,
+              name: true,
+              email: true,
+            },
+          },
+        },
+      });
+
+      if (cvs.length === 0) {
+        return res.status(200).json({
+          success: true,
+          message: "No CVs found in the system",
+          recommendations: [],
+        });
+      }
+
+      // Filter out CVs with missing files
+      const validCvs = cvs.filter((cv) => fs.existsSync(cv.filePath));
+
+      if (validCvs.length === 0) {
+        return res.status(200).json({
+          success: true,
+          message: "No valid CV files found in the system",
+          recommendations: [],
+        });
+      }
+
+      try {
+        // Create form data for sending to FastAPI
+        const formData = new FormData();
+        formData.append("job_description", job.description);
+
+        // Add all CV files to form data
+        for (const cv of validCvs) {
+          if (fs.existsSync(cv.filePath)) {
+            formData.append("cv_files", fs.createReadStream(cv.filePath), {
+              filename: cv.fileName,
+              contentType: "application/pdf",
+            });
+          }
+        }
+
+        // Send request to FastAPI service
+        console.log(
+          "Sending request to FastAPI for employee recommendations with",
+          validCvs.length,
+          "CVs"
+        );
+        const response = await axios
+          .post(
+            "http://127.0.0.1:8000/api/admin/employee-recommendations",
+            formData,
+            {
+              headers: {
+                ...formData.getHeaders(),
+              },
+              maxBodyLength: Infinity,
+              maxContentLength: Infinity,
+              timeout: 300000, // 5 minutes timeout for potentially large operations
+            }
+          )
+          .catch((error) => {
+            console.error("FastAPI request error:", error.message, error.code);
+
+            if (error.code === "ECONNABORTED") {
+              // If timeout occurs, we'll manually process a subset of CVs
+              console.log("Connection timed out, trying with a subset of CVs");
+              throw new Error(
+                "The recommendation service timed out. Processing large PDF files can take time. Please try again with fewer CVs or contact support."
+              );
+            }
+            if (error.code === "ECONNREFUSED") {
+              console.log("FastAPI server not running or inaccessible");
+              throw new Error(
+                "The recommendation service is currently unavailable. Please check if the FastAPI server is running at http://127.0.0.1:8000."
+              );
+            }
+            if (error.response) {
+              // The request was made and the server responded with a status code
+              // that falls out of the range of 2xx
+              console.error("Error response data:", error.response.data);
+              console.error("Error response status:", error.response.status);
+              console.error("Full error:", error);
+              throw new Error(
+                `The recommendation service returned an error: ${
+                  error.response.status
+                } - ${JSON.stringify(error.response.data)}`
+              );
+            }
+            console.error("Unexpected error type:", error);
+            throw error;
+          });
+
+        // Log the response from FastAPI service for debugging
+        console.log("FastAPI response data count:", response.data.length);
+        console.log(
+          "First result sample:",
+          response.data[0]
+            ? JSON.stringify(response.data[0]).substring(0, 200) + "..."
+            : "No results"
+        );
+
+        // Sort the response data by combined_score in descending order
+        if (response.data && response.data.length > 0) {
+          response.data.sort((a, b) => {
+            const scoreA = a.combined_score || 0;
+            const scoreB = b.combined_score || 0;
+            return scoreB - scoreA;
+          });
+          console.log("Sorted FastAPI response by combined_score");
+        }
+
+        // Return early if no results
+        if (!response.data || response.data.length === 0) {
+          console.log("No data returned from FastAPI service");
+          return res.status(200).json({
+            success: true,
+            message: "No candidate matches found for this job",
+            recommendations: [],
+          });
+        }
+
+        // Log email field for debugging
+        if (response.data[0]) {
+          console.log("Email field from result:", response.data[0].email);
+          console.log(
+            "CV data field sample:",
+            response.data[0].cv_data
+              ? JSON.stringify(response.data[0].cv_data).substring(0, 100) +
+                  "..."
+              : "No CV data"
+          );
+        }
+
+        // Map the rankings to include user information
+        const recommendations = response.data
+          .map((result) => {
+            // Find the CV by filename
+            const cv = cvs.find((c) => c.fileName === result.cv_filename);
+
+            if (!cv) {
+              console.log(`CV not found for filename: ${result.cv_filename}`);
+              // Instead of returning null, create a recommendation with data from the result
+              return {
+                ...result,
+                user: {
+                  id: null,
+                  name: result.cv_data?.full_name || "Unknown User",
+                  email: result.email || "unknown@example.com",
+                },
+                cv: {
+                  id: null,
+                  fileName: result.cv_filename,
+                  skills: result.skills || result.cv_data?.skills || [],
+                  experiences:
+                    result.experiences || result.cv_data?.experiences || [],
+                  education:
+                    result.education || result.cv_data?.education || [],
+                },
+              };
+            }
+
+            if (!cv.user) {
+              console.log(
+                `User not found for CV with filename: ${cv.fileName}, will use email from CV data: ${result.email}`
+              );
+            }
+
+            // Create a user object even if cv.user is null to ensure consistent data
+            const userObj = cv.user || {
+              id: null,
+              name: result.cv_data?.full_name || "Unknown",
+              email: result.email || "unknown@example.com",
+            };
+
+            return {
+              ...result,
+              user: userObj,
+              cv: {
+                id: cv?.id || null,
+                fileName: cv?.fileName || result.cv_filename,
+                skills: cv?.skills || result.cv_data?.skills || [],
+                experiences:
+                  cv?.experiences || result.cv_data?.experiences || [],
+                education: cv?.education || result.cv_data?.education || [],
+              },
+            };
+          })
+          .filter((item) => item !== null); // Filter out any null entries
+
+        // Sort recommendations by combined_score in descending order
+        recommendations.sort(
+          (a, b) => (b.combined_score || 0) - (a.combined_score || 0)
+        );
+
+        console.log("Final recommendations count:", recommendations.length);
+
+        res.status(200).json({
+          success: true,
+          recommendations,
+        });
+      } catch (processingError) {
+        console.error(
+          "Error processing CVs with recommendation service:",
+          processingError
+        );
+        return res.status(500).json({
+          error: "Failed to process CVs",
+          message: processingError.message,
+        });
+      }
+    } catch (error) {
+      console.error("Error in job candidates route:", error);
+      res.status(500).json({ error: "Internal server error" });
+    }
+  }
+);
+
+module.exports = router;

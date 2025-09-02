@@ -1,0 +1,240 @@
+[
+    {
+        "cv_data": {
+            "email": "david.williams@reallygreatsite.com",
+            "experiences": [
+                "Here are the work experiences extracted from the text:",
+                "```",
+                "[",
+                "{",
+                "\"company_name\": \"Company Name\",",
+                "\"job_position\": \"[Unknown]\",",
+                "\"achievements\": [",
+                "\"Optimized database queries and implemented caching strategies that improved application performance by 50%.\",",
+                "\"Designed and built RESTful API services that process over 1M requests daily with 99.9% uptime.\"",
+                "],",
+                "\"dates\": \"2022-2025\"",
+                "},",
+                "{",
+                "\"company_name\": \"Company Name\",",
+                "\"job_position\": \"[Unknown]\",",
+                "\"achievements\": [",
+                "\"Designed and built RESTful API services that process over 1M requests daily with 99.9% uptime.\"",
+                "],",
+                "\"dates\": \"2017-2021\"",
+                "}",
+                "]",
+                "```",
+                "Note: Unfortunately, the job position is listed as \"[Unknown]\" for both work experiences, which makes it difficult to extract specific information about each role. If you have any other questions or need further assistance, feel free to ask!"
+            ],
+            "education": [
+                "Here are the education details extracted as a list:",
+                "1. **University Name (2015)**",
+                "* Degree: Bachelor of Science in Computer Science",
+                "* Focus: Software engineering",
+                "* Thesis: Distributed systems optimization",
+                "2. **University Name (2013)**",
+                "* Degree: Master's degree in Data Science",
+                "* Specialization: Machine learning algorithms",
+                "* Research project: Predictive analytics for healthcare",
+                "3. **University Name (2011)**",
+                "* Degree: [Unknown]"
+            ],
+            "skills": [
+                "Here are the skills extracted as a list:",
+                "1. **Analytical Skills**",
+                "2. **Machine Learning**",
+                "3. **Statistical Analysis**",
+                "4. **Database Query Optimization**",
+                "5. **Caching Strategies**",
+                "6. **API Design and Development**",
+                "7. **RESTful API Services**",
+                "8. **Software Engineering**",
+                "9. **Distributed Systems Optimization**",
+                "10. **Predictive Analytics for Healthcare**",
+                "11. **Machine Learning Algorithms**",
+                "**Programming/Development Skills (implied, but not explicitly stated in the \"Skills\" section)**",
+                "1. Programming languages (not specified)",
+                "2. UI/UX design",
+                "3. Visual Design",
+                "**Language Skills**",
+                "1. English (expertise level)",
+                "2. Spanish (expertise level)",
+                "3. Japanese (expertise level)",
+                "4. Korean (expertise level)",
+                "**Soft Skills**",
+                "1. Leadership",
+                "2. Coaching"
+            ]
+        },
+        "similarity_score": 0.3992857336997986,
+        "cv_text": "Contact: david.williams@reallygreatsite.com Skills: Here are the skills extracted as a list:, 1. **Analytical Skills**, 2. **Machine Learning**, 3. **Statistical Analysis**, 4. **Database Query Optimization**, 5. **Caching Strategies**, 6. **API Design and Development**, 7. **RESTful API Services**, 8. **Software Engineering**, 9. **Distributed Systems Optimization**, 10. **Predictive Analytics for Healthcare**, 11. **Machine Learning Algorithms**, **Programming/Development Skills (implied, but not explicitly stated in the \"Skills\" section)**, 1. Programming languages (not specified), 2. UI/UX design, 3. Visual Design, **Language Skills**, 1. English (expertise level), 2. Spanish (expertise level), 3. Japanese (expertise level), 4. Korean (expertise level), **Soft Skills**, 1. Leadership, 2. Coaching Experiences: Here are the work experiences extracted from the text: | ``` | [ | { | \"company_name\": \"Company Name\", | \"job_position\": \"[Unknown]\", | \"achievements\": [ | \"Optimized database queries and implemented caching strategies that improved application performance by 50%.\", | \"Designed and built RESTful API services that process over 1M requests daily with 99.9% uptime.\" | ], | \"dates\": \"2022-2025\" | }, | { | \"company_name\": \"Company Name\", | \"job_position\": \"[Unknown]\", | \"achievements\": [ | \"Designed and built RESTful API services that process over 1M requests daily with 99.9% uptime.\" | ], | \"dates\": \"2017-2021\" | } | ] | ``` | Note: Unfortunately, the job position is listed as \"[Unknown]\" for both work experiences, which makes it difficult to extract specific information about each role. If you have any other questions or need further assistance, feel free to ask! Education: Here are the education details extracted as a list: | 1. **University Name (2015)** | * Degree: Bachelor of Science in Computer Science | * Focus: Software engineering | * Thesis: Distributed systems optimization | 2. **University Name (2013)** | * Degree: Master's degree in Data Science | * Specialization: Machine learning algorithms | * Research project: Predictive analytics for healthcare | 3. **University Name (2011)** | * Degree: [Unknown]"
+    },
+    {
+        "cv_data": {
+            "email": "barbara.martinez@reallygreatsite.com",
+            "experiences": [
+                "Here is the list of work experiences:",
+                "1. **Company Name (2023-2025)**",
+                "* Job Position: Data Scientist",
+                "* Achievements:",
+                "+ Optimized database queries, improving application performance by 50%",
+                "+ Implemented caching strategies",
+                "2. **Company Name (2019-2022)**",
+                "* Job Position: Data Scientist/Engineer",
+                "* Achievements:",
+                "+ Implemented CI/CD pipeline, reducing deployment time by 65% and bug reports by 30%",
+                "+ Automated testing"
+            ],
+            "education": [
+                "Here are the education details extracted as a list:",
+                "1. **Bachelor of Science in Computer Science with focus on software engineering (2015)**",
+                "* University Name: [University Name]",
+                "2. **Master's degree in Data Science with specialization in machine learning algorithms (2013)**",
+                "* University Name: [University Name]",
+                "* Research project: Predictive analytics for healthcare",
+                "3. **Full Stack Web Development certification (not specified)**",
+                "* Emphasis on modern JavaScript frameworks and responsive design principles"
+            ],
+            "skills": [
+                "Here are the skills extracted as a list:",
+                "1. **Data Science**",
+                "2. **Machine Learning**",
+                "3. **Statistical Analysis**",
+                "4. **UI/UX (User Interface/User Experience)**",
+                "5. **Visual Design**",
+                "6. **Leadership**",
+                "7. **Coaching**",
+                "Let me know if you'd like me to extract any other information from the text!"
+            ]
+        },
+        "similarity_score": 0.30473792552948,
+        "cv_text": "Contact: barbara.martinez@reallygreatsite.com Skills: Here are the skills extracted as a list:, 1. **Data Science**, 2. **Machine Learning**, 3. **Statistical Analysis**, 4. **UI/UX (User Interface/User Experience)**, 5. **Visual Design**, 6. **Leadership**, 7. **Coaching**, Let me know if you'd like me to extract any other information from the text! Experiences: Here is the list of work experiences: | 1. **Company Name (2023-2025)** | * Job Position: Data Scientist | * Achievements: | + Optimized database queries, improving application performance by 50% | + Implemented caching strategies | 2. **Company Name (2019-2022)** | * Job Position: Data Scientist/Engineer | * Achievements: | + Implemented CI/CD pipeline, reducing deployment time by 65% and bug reports by 30% | + Automated testing Education: Here are the education details extracted as a list: | 1. **Bachelor of Science in Computer Science with focus on software engineering (2015)** | * University Name: [University Name] | 2. **Master's degree in Data Science with specialization in machine learning algorithms (2013)** | * University Name: [University Name] | * Research project: Predictive analytics for healthcare | 3. **Full Stack Web Development certification (not specified)** | * Emphasis on modern JavaScript frameworks and responsive design principles"
+    },
+    {
+        "cv_data": {
+            "email": "hello@reallygreatsite.com",
+            "experiences": [
+                "Here is the work experience extracted from the text in a list format:",
+                "* **Marketing Manager & Specialist at Borcelle Studio (2030-Present)**",
+                "+ Led the development and implementation of comprehensive marketing strategies resulting in 20% increase in brand visibility and 15% growth in sales",
+                "+ Launched and managed multiple cross-channel campaigns resulting in improved customer acquisition and retention rates",
+                "* **Marketing Manager & Specialist at Fauget Studio (2025-2029)**",
+                "+ Conducted market research to identify emerging trends and consumer preferences",
+                "+ Oversaw the creation of engaging content for various platforms, collaborating with internal teams and external agencies",
+                "* **Marketing Manager & Specialist at Studio Shodwe (2024-2025)**",
+                "+ Developed and executed targeted marketing campaigns resulting in 25% increase in lead generation",
+                "+ Implemented SEO strategies that improved website traffic by 30%",
+                "+ Collaborated with sales teams to create effective sales collateral, presentations, and promotional materials"
+            ],
+            "education": [
+                "Here are the education details extracted as a list:",
+                "* **Master of Business Management**, Borcelle University (2029-2030)",
+                "+ GPA: 3.8 / 4.0",
+                "* **Bachelor of Business Management**, Borcelle University (2025-2029)",
+                "+ GPA: 3.8 / 4.0"
+            ],
+            "skills": [
+                "Here are the skills extracted from the text as a list:",
+                "1. Project Management",
+                "2. Public Relations",
+                "3. Teamwork",
+                "4. Time Management",
+                "5. Leadership",
+                "6. Effective Communication",
+                "7. Critical Thinking",
+                "Note that I did not include languages in this list, as the question specifically asked for skills."
+            ]
+        },
+        "similarity_score": 0.28449156880378723,
+        "cv_text": "Contact: hello@reallygreatsite.com Skills: Here are the skills extracted from the text as a list:, 1. Project Management, 2. Public Relations, 3. Teamwork, 4. Time Management, 5. Leadership, 6. Effective Communication, 7. Critical Thinking, Note that I did not include languages in this list, as the question specifically asked for skills. Experiences: Here is the work experience extracted from the text in a list format: | * **Marketing Manager & Specialist at Borcelle Studio (2030-Present)** | + Led the development and implementation of comprehensive marketing strategies resulting in 20% increase in brand visibility and 15% growth in sales | + Launched and managed multiple cross-channel campaigns resulting in improved customer acquisition and retention rates | * **Marketing Manager & Specialist at Fauget Studio (2025-2029)** | + Conducted market research to identify emerging trends and consumer preferences | + Oversaw the creation of engaging content for various platforms, collaborating with internal teams and external agencies | * **Marketing Manager & Specialist at Studio Shodwe (2024-2025)** | + Developed and executed targeted marketing campaigns resulting in 25% increase in lead generation | + Implemented SEO strategies that improved website traffic by 30% | + Collaborated with sales teams to create effective sales collateral, presentations, and promotional materials Education: Here are the education details extracted as a list: | * **Master of Business Management**, Borcelle University (2029-2030) | + GPA: 3.8 / 4.0 | * **Bachelor of Business Management**, Borcelle University (2025-2029) | + GPA: 3.8 / 4.0"
+    },
+    {
+        "cv_data": {
+            "email": "hello@reallygreatsite.com",
+            "experiences": [
+                "Here are Lorna Alvarado's work experiences listed out:",
+                "1. **Inside Sales Representative (2021-2023)**",
+                "* Developed and executed sales strategies, resulting in a 25% increase in annual revenue",
+                "* Managed a portfolio of 50+ clients, achieving a 95% customer retention rate",
+                "* Conducted market research to identify new business opportunities and target prospects",
+                "2. **Inside Sales Representative (2019-2021)**",
+                "* Prospected and qualified leads through cold calling, email campaigns, and networking events",
+                "* Increased sales by 20% by implementing effective upselling and cross-selling strategies",
+                "* Maintained up-to-date knowledge of product features and benefits to provide accurate information to clients",
+                "* Collaborated with the marketing team to develop targeted sales materials and promotional offers",
+                "* Provided exceptional customer service, addressing inquiries and resolving issues in a timely manner",
+                "3. **Sales Associate (2017-2019)**",
+                "* Prospected and qualified leads through cold calling, email campaigns, and networking events",
+                "* Increased sales by 20% by implementing effective upselling and cross-selling strategies",
+                "* Maintained up-to-date knowledge of product features and benefits to provide accurate information to clients",
+                "* Collaborated with the marketing team to develop targeted sales materials and promotional offers",
+                "* Provided exceptional customer service, addressing inquiries and resolving issues in a timely manner"
+            ],
+            "education": [
+                "Here are the education details extracted as a list:",
+                "* **Education**",
+                "+ Bachelor of Marketing, Wardiere University (2016-2020)",
+                "+ BA Sales and Commerce, Wardiere University (2020-2023)"
+            ],
+            "skills": [
+                "Here is the list of skills extracted from the text:",
+                "1. **Sales Strategies**",
+                "2. **Negotiation Skills**",
+                "3. **Problem-Solving**",
+                "4. **Time Management**",
+                "5. **Presentation Skills**",
+                "6. **Networking**",
+                "7. **Market Research**",
+                "Additionally, Lorna Alvarado's language proficiency skills are also mentioned:",
+                "8. **English**",
+                "9. **French**"
+            ]
+        },
+        "similarity_score": 0.2563130259513855,
+        "cv_text": "Contact: hello@reallygreatsite.com Skills: Here is the list of skills extracted from the text:, 1. **Sales Strategies**, 2. **Negotiation Skills**, 3. **Problem-Solving**, 4. **Time Management**, 5. **Presentation Skills**, 6. **Networking**, 7. **Market Research**, Additionally, Lorna Alvarado's language proficiency skills are also mentioned:, 8. **English**, 9. **French** Experiences: Here are Lorna Alvarado's work experiences listed out: | 1. **Inside Sales Representative (2021-2023)** | * Developed and executed sales strategies, resulting in a 25% increase in annual revenue | * Managed a portfolio of 50+ clients, achieving a 95% customer retention rate | * Conducted market research to identify new business opportunities and target prospects | 2. **Inside Sales Representative (2019-2021)** | * Prospected and qualified leads through cold calling, email campaigns, and networking events | * Increased sales by 20% by implementing effective upselling and cross-selling strategies | * Maintained up-to-date knowledge of product features and benefits to provide accurate information to clients | * Collaborated with the marketing team to develop targeted sales materials and promotional offers | * Provided exceptional customer service, addressing inquiries and resolving issues in a timely manner | 3. **Sales Associate (2017-2019)** | * Prospected and qualified leads through cold calling, email campaigns, and networking events | * Increased sales by 20% by implementing effective upselling and cross-selling strategies | * Maintained up-to-date knowledge of product features and benefits to provide accurate information to clients | * Collaborated with the marketing team to develop targeted sales materials and promotional offers | * Provided exceptional customer service, addressing inquiries and resolving issues in a timely manner Education: Here are the education details extracted as a list: | * **Education** | + Bachelor of Marketing, Wardiere University (2016-2020) | + BA Sales and Commerce, Wardiere University (2020-2023)"
+    },
+    {
+        "cv_data": {
+            "email": "james.brown@reallygreatsite.com",
+            "experiences": [
+                "Here is the work experience extracted from the text in a list format:",
+                "* **Company Name (2021 -)**:",
+                "+ Led rebranding initiative that increased brand recognition by 35% and customer loyalty by 28%.",
+                "+ Job Position: (no specific job position mentioned)",
+                "* **Company Name (2018 - 2020)**:",
+                "+ Created and managed social media campaigns that grew follower base by 120% and engagement rate by 45%."
+            ],
+            "education": [
+                "Here are the education details extracted as a list:",
+                "* University Name 1, Bachelor's Degree in Marketing with specialization in digital strategies",
+                "* Senior project focused on emerging social media platforms.",
+                "* University Name 2, Master's in Business Administration with emphasis on brand management",
+                "+ Research thesis on consumer psychology in digital environments.",
+                "* University Name 3, Digital Marketing certification with focus on analytics, SEO, and paid advertising strategies across multiple platforms."
+            ],
+            "skills": [
+                "Here is the list of skills extracted from the text:",
+                "1. Marketing strategy development and execution",
+                "2. Digital marketing",
+                "3. Social media campaign management",
+                "4. Brand recognition growth (35% increase)",
+                "5. Customer loyalty growth (28% increase)",
+                "6. Analytics",
+                "7. SEO (Search Engine Optimization)",
+                "8. Paid advertising strategies",
+                "9. User Interface/User Experience (UI/UX) design",
+                "10. Visual Design",
+                "11. Leadership",
+                "12. Coaching",
+                "13. Spanish (language proficiency)",
+                "14. English (language proficiency)",
+                "15. Japanese (language proficiency)",
+                "16. Korean (language proficiency)",
+                "Let me know if you'd like me to extract any specific type of skills or if you have any further requests!"
+            ]
+        },
+        "similarity_score": 0.24647507071495056,
+        "cv_text": "Contact: james.brown@reallygreatsite.com Skills: Here is the list of skills extracted from the text:, 1. Marketing strategy development and execution, 2. Digital marketing, 3. Social media campaign management, 4. Brand recognition growth (35% increase), 5. Customer loyalty growth (28% increase), 6. Analytics, 7. SEO (Search Engine Optimization), 8. Paid advertising strategies, 9. User Interface/User Experience (UI/UX) design, 10. Visual Design, 11. Leadership, 12. Coaching, 13. Spanish (language proficiency), 14. English (language proficiency), 15. Japanese (language proficiency), 16. Korean (language proficiency), Let me know if you'd like me to extract any specific type of skills or if you have any further requests! Experiences: Here is the work experience extracted from the text in a list format: | * **Company Name (2021 -)**: | + Led rebranding initiative that increased brand recognition by 35% and customer loyalty by 28%. | + Job Position: (no specific job position mentioned) | * **Company Name (2018 - 2020)**: | + Created and managed social media campaigns that grew follower base by 120% and engagement rate by 45%. Education: Here are the education details extracted as a list: | * University Name 1, Bachelor's Degree in Marketing with specialization in digital strategies | * Senior project focused on emerging social media platforms. | * University Name 2, Master's in Business Administration with emphasis on brand management | + Research thesis on consumer psychology in digital environments. | * University Name 3, Digital Marketing certification with focus on analytics, SEO, and paid advertising strategies across multiple platforms."
+    }
+]

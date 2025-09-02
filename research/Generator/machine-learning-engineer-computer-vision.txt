@@ -1,0 +1,16 @@
+Machine Learning Engineer - Computer Vision
+Remote · 2 weeks ago
+
+About the job
+**Machine Learning Engineer - **Computer Vision **Location: **Remote Permanent Remote **Contract length** - 6 - 12 Months **Opportunit**y- Full Time, 8 hours, Overlap Required: 4 hours **GMT Total Years Of exp**: 3+ years experience **Mandatory Skills**: Python - 3 yrs, TensorFlow - 2 yrs, OpenCV - 2 yrs **About The Role **We are looking for a Machine Learning Engineer specialized in computer vision to develop cutting-edge solutions for our retail analytics platform. **Responsibilities**
+* Develop and deploy computer vision models for object detection and tracking
+* Optimize models for edge deployment on various hardware
+* Collaborate with product and data teams to define features
+**Requirements**
+* Strong experience with computer vision algorithms and techniques
+* Experience deploying ML models to production
+* Knowledge of ML optimization techniques for embedded systems
+We are looking for a Machine Learning Engineer specialized in computer vision to develop cutting-edge solutions for our retail analytics platform. If you're passionate about computer vision and eager to push the boundaries of computer vision-driven software development, we'd love to hear from you! **Nice To Have**
+* Nice to have 1
+* Nice to have 2
+Skills: python,tensorflow,opencv,computer vision,machine learning,edge computing

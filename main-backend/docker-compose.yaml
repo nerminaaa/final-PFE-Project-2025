@@ -1,0 +1,15 @@
+version: "1.0"
+services:
+  cvapp:
+    image: postgres:latest
+    container_name: cvapp
+    environment:
+      POSTGRES_USER: cvapp
+      POSTGRES_PASSWORD: cvapp
+      POSTGRES_DB: cvapp
+    ports:
+      - "5432:5432"
+    networks:
+      - cvapp
+networks:
+  cvapp:

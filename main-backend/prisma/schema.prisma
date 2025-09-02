@@ -1,0 +1,56 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  password  String
+  role      Role     @default(USER)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  cv        CV?
+  jobs      Job[]    @relation("CreatedJobs")
+  cvFile    String?
+}
+
+model Job {
+  id               String    @id @default(cuid())
+  title            String
+  company          String
+  location         String
+  description      String
+  requirements     String[]
+  responsibilities String[]
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+  isActive         Boolean   @default(true)
+  createdBy        User      @relation("CreatedJobs", fields: [createdById], references: [id])
+  createdById      String
+}
+
+model CV {
+  id          String   @id @default(cuid())
+  fileName    String
+  filePath    String
+  uploadDate  DateTime @default(now())
+  processedAt DateTime?
+  skills      String[]
+  experiences String[]
+  education   String[]
+  userId      String   @unique
+  user        User     @relation(fields: [userId], references: [id])
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+

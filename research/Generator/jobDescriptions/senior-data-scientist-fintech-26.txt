@@ -1,0 +1,29 @@
+Senior Data Scientist - FinTech
+New York or Remote · 1 week ago
+
+About the job
+**Senior Data Scientist - **FinTech **Location: **New York or Remote Permanent Remote **Contract length** - Permanent **Opportunit**y- Full Time, 8 hours, Overlap Required: 6 hours **EST Total Years Of exp**: 6+ years experience **Mandatory Skills**: Python - 5 yrs, Machine Learning - 4 yrs, SQL - 3 yrs, Financial data analysis - 3 yrs **About The Role **We are looking for an experienced Data Scientist to join our FinTech company. You will work on developing predictive models for financial fraud detection, risk assessment, and algorithmic trading strategies. This role requires a strong background in machine learning, statistical analysis, and financial domain knowledge. **Responsibilities**
+* Develop and implement machine learning models for financial applications.
+* Process and analyze large financial datasets to identify patterns and insights.
+* Create automated risk assessment and fraud detection systems.
+* Build and optimize algorithmic trading strategies.
+* Collaborate with engineering teams to implement models in production.
+* Communicate complex findings to stakeholders in clear, actionable terms.
+* Stay current with the latest research in machine learning and financial technology.
+* Mentor junior data scientists and contribute to best practices.
+**Requirements**
+* Advanced degree in Computer Science, Statistics, Mathematics, or related field.
+* Strong programming skills in Python and proficiency with data science libraries (pandas, numpy, scikit-learn, TensorFlow/PyTorch).
+* Experience with SQL and NoSQL databases.
+* Proven track record of building and deploying machine learning models in production.
+* Knowledge of financial markets, products, and regulations.
+* Experience with time series analysis and forecasting methods.
+* Strong understanding of statistical methods and experimental design.
+* Excellent communication skills and ability to explain complex concepts to non-technical audiences.
+We are looking for an experienced Data Scientist to join our FinTech company. If you're passionate about fintech and eager to push the boundaries of fintech-driven software development, we'd love to hear from you! **Nice To Have**
+* Experience with cloud-based machine learning platforms (AWS SageMaker, Google AI Platform, Azure ML).
+* Knowledge of NLP techniques for financial text analysis.
+* Experience with Spark or other big data technologies.
+* CFA, FRM, or other financial certifications.
+* Published research in machine learning or financial modeling.
+Skills: python,machine learning,sql,financial data analysis,pandas,numpy,scikit-learn,tensorflow,pytorch,time series analysis,forecasting,risk modeling,fraud detection,algorithmic trading,statistical analysis,data visualization,financial markets,quantitative analysis,feature engineering,model deployment,a/b testing,cloud computing,aws,google cloud,azure,big data,spark,kafka,mongodb,deep learning,reinforcement learning,nlp,financial regulations,data ethics,jupyter notebooks,git,docker,financial modeling,predictive analytics

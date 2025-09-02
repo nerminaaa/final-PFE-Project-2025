@@ -1,0 +1,30 @@
+Sr Rust Developer - LLM
+Anywhere in the World · 3 weeks ago
+
+**About the job**
+**Sr Rust Developer - LLM**
+**Location:** Anywhere in the World (Remote)
+**Contract Length:** 5 - 20 Months
+**Work Type:** Full Time, 8 hours/day
+**Overlap Required:** 5 hours
+**Timezone:** PST
+**Experience:** 5+ years
+**Mandatory Skills:** Rust - 3 yrs, Tokio, Actix, Rocket - 3 yrs, Serde, Rayon - 3 yrs
+
+**Role Description**
+Develop Rust-based software focusing on AI-assisted code evaluation and optimization.
+
+**Responsibilities**
+* Modify and improve complex Rust codebases.
+* Implement new features ensuring memory safety.
+* Debug and fix ownership-related issues.
+
+**Requirements**
+* 3+ years of Rust experience.
+* Familiarity with Rust frameworks and async programming.
+* Knowledge of cargo testing and profiling.
+
+**Nice To Have**
+* Open-source Rust contributions.
+
+**Skills**: Rust, Tokio, Concurrency, Profiling

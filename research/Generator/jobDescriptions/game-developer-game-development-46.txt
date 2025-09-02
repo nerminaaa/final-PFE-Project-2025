@@ -1,0 +1,18 @@
+Game Developer - Game Development
+Remote, Global · 2 weeks ago
+
+About the job
+**Game Developer - **Game Development **Location: **Remote, Global Permanent Remote **Contract length** - 6 - 12 Months **Opportunit**y- Contract, 8 hours, Overlap Required: 2 hours **PST Total Years Of exp**: 3+ years experience **Mandatory Skills**: C# - 3 yrs, Unity - 3 yrs, Game Physics - 2 yrs **About The Role **We are seeking a Game Developer to create engaging game experiences. You will design, develop, and test game features and mechanics. **Responsibilities**
+* Develop game mechanics and features using Unity
+* Collaborate with designers and artists
+* Optimize game performance and debug issues
+* Implement game physics and interactivity
+**Requirements**
+* Experience with Unity game engine
+* Strong coding skills in C#
+* Knowledge of game design principles
+* Portfolio demonstrating game projects
+We are seeking a Game Developer to create engaging game experiences. If you're passionate about game development and eager to push the boundaries of game development-driven software development, we'd love to hear from you! **Nice To Have**
+* Experience with VR/AR development
+* Knowledge of multiplayer networking
+Skills: c#,unity,game development,game physics,debugging,performance optimization,vr/ar,multiplayer,game design

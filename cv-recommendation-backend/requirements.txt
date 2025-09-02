@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sentence-transformers
+scikit-learn
+torch
+numpy
+python-dotenv
+pydantic
+requests
+python-multipart
+PyPDF2>=3.0.0
